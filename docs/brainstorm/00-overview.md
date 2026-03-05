@@ -73,6 +73,7 @@ A math training platform where users solve tasks to build and strengthen their m
 | Performance scoring (two-layer: Beta distributions + display mapping) | **Decided** | [01 -- Performance Scoring](01-performance-scoring.md) |
 | Onboarding, cold-start, and motivation | Design | [02 -- Onboarding and UX](02-onboarding-and-ux.md) |
 | DAG-aware adaptive task recommendation | Design | [03 -- Adaptive Algorithm](03-adaptive-algorithm.md) |
+| Review, improvements, and new ideas | Review | [04 -- Review and New Ideas](04-review-and-new-ideas.md) |
 
 ## Open Questions and Decision Log
 
